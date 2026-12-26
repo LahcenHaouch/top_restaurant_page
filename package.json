@@ -1,0 +1,24 @@
+{
+  "name": "top_restaurant_page",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LahcenHaouch/top_restaurant_page.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/LahcenHaouch/top_restaurant_page/issues"
+  },
+  "homepage": "https://github.com/LahcenHaouch/top_restaurant_page#readme",
+  "devDependencies": {
+    "webpack": "^5.114.4",
+    "webpack-cli": "^8.0.0",
+    "webpack-dev-server": "^6.4.1"
+  }
+}
