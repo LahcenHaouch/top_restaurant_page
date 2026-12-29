@@ -1,0 +1,44 @@
+html {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  max-width: 756px;
+  margin-inline: auto;
+  background-size: 350px;
+  background-repeat: repeat;
+}
+
+nav {
+  margin-bottom: 1rem;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+button {
+  background-color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 0;
+  border-bottom: 3px solid transparent;
+
+  &:hover,
+  &[data-active="true"] {
+    border-color: #ea4e21;
+  }
+}
+
+img {
+  margin-bottom: 1rem;
+}
+
+h1 {
+  margin-bottom: 1rem;
+}
+
+body {
+  padding: 2rem;
+}

@@ -7,4 +7,12 @@ export default {
   devServer: {
     watchFiles: ["./src/index.html"],
   },
+  module: {
+    rules: [
+      {
+        test: /\.(png|svg|jpg|jpeg|gif)$/i,
+        type: "asset/resource",
+      },
+    ],
+  },
 };
