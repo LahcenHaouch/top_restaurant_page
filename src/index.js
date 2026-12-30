@@ -1,9 +1,11 @@
 import Home from "./home";
 import Menu from "./menu";
+import About from "./about";
 
 const tabs = {
   home: Home,
   menu: Menu,
+  about: About,
 };
 
 let activeTab = "home";
