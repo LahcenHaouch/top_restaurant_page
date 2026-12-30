@@ -1,7 +1,9 @@
 import Home from "./home";
+import Menu from "./menu";
 
 const tabs = {
   home: Home,
+  menu: Menu,
 };
 
 let activeTab = "home";
@@ -9,7 +11,7 @@ let activeTab = "home";
 const nav = document.querySelector("nav");
 const content = document.getElementById("content");
 
-content.innerHTML = tabs[activeTab]();
+content.innerHTML = tabs[activeTab];
 
 nav.addEventListener("click", (event) => {
   const { target } = event;
@@ -22,5 +24,7 @@ nav.addEventListener("click", (event) => {
   const { tab } = target.dataset;
   target.dataset.active = "true";
   activeTab = tab;
-  content.innerHTML = tabs[activeTab]();
+  console.log({ activeTab });
+  console.log("here", tabs[activeTab]);
+  content.innerHTML = tabs[activeTab];
 });
