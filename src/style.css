@@ -2,7 +2,7 @@ html {
   body {
     max-width: 756px;
     margin-inline: auto;
-    padding: 1rem 2rem;
+    padding-inline: 2rem;
     nav {
       margin-bottom: 1rem;
       ul {
@@ -44,9 +44,15 @@ html {
       font-style: italic;
     }
 
+    #content {
+      padding-bottom: 1rem;
+    }
+
     #menu {
       section {
-        margin-bottom: 1.5rem;
+        &:not(:last-of-type) {
+          margin-bottom: 1.5rem;
+        }
         ul {
           display: flex;
           flex-direction: column;

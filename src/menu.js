@@ -30,7 +30,7 @@ const menu = [
       {
         title: "Tajine d'Agneau aux Pruneaux et Amandes",
         description:
-          "• Fall-off-the-bone lamb shank caramelized with cinnamon, honey-glazed prunes, and toasted Marcona almonds.",
+          "Fall-off-the-bone lamb shank caramelized with cinnamon, honey-glazed prunes, and toasted Marcona almonds.",
       },
       {
         title: "Tajine de Légumes de Saison & Chermoula",

@@ -24,7 +24,5 @@ nav.addEventListener("click", (event) => {
   const { tab } = target.dataset;
   target.dataset.active = "true";
   activeTab = tab;
-  console.log({ activeTab });
-  console.log("here", tabs[activeTab]);
   content.innerHTML = tabs[activeTab];
 });
