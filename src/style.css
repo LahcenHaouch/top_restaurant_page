@@ -2,9 +2,10 @@ html {
   body {
     max-width: 756px;
     margin-inline: auto;
+    padding-top: 1rem;
     padding-inline: 2rem;
     nav {
-      margin-bottom: 1rem;
+      margin-bottom: 1.5rem;
       ul {
         padding: 0;
         list-style: none;
@@ -26,6 +27,9 @@ html {
     }
 
     img {
+      margin-inline: auto;
+      width: 500px;
+      clip-path: polygon(0 50%, 50% 100%, 100% 50%, 50% 0);
       margin-bottom: 1rem;
     }
 
