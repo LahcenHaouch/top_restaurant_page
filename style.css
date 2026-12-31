@@ -1,0 +1,79 @@
+/*!***************************!*\
+  !*** css ./src/style.css ***!
+  \***************************/
+html {
+  body {
+    max-width: 756px;
+    margin-inline: auto;
+    padding-top: 1rem;
+    padding-inline: 2rem;
+    nav {
+      margin-bottom: 1.5rem;
+      ul {
+        padding: 0;
+        list-style: none;
+        display: flex;
+        gap: 1rem;
+        button {
+          background-color: white;
+          border: none;
+          cursor: pointer;
+          border-radius: 0;
+          border-bottom: 3px solid transparent;
+
+          &:hover,
+          &[data-active="true"] {
+            border-color: #ea4e21;
+          }
+        }
+      }
+    }
+
+    img {
+      margin-inline: auto;
+      width: 500px;
+      clip-path: polygon(0 50%, 50% 100%, 100% 50%, 50% 0);
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      margin-bottom: 1rem;
+      font-style: italic;
+    }
+
+    h2 {
+      text-decoration: underline;
+      margin-bottom: 0.5rem;
+    }
+
+    h2,
+    h3 {
+      font-style: italic;
+    }
+
+    #content {
+      padding-bottom: 1rem;
+    }
+
+    #menu {
+      section {
+        &:not(:last-of-type) {
+          margin-bottom: 1.5rem;
+        }
+        ul {
+          display: flex;
+          flex-direction: column;
+          gap: 0.5rem;
+        }
+      }
+
+      ul {
+        list-style: none;
+        padding-left: 0;
+      }
+    }
+  }
+}
+
+
+/*# sourceMappingURL=style.css.map*/
